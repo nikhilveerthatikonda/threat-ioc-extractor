@@ -1,0 +1,12 @@
+# Threat Advisory: Operation Midnight Shadow
+
+On July 20, 2026, our SOC detected a new persistent threat targeting financial sectors. The attackers initially gained access via phishing emails sent from admin@secure-update-portal.com and hr@fakedomain-verify.org.
+
+Once inside the network, the malware communicates with several external Command and Control (C2) servers. We have observed traffic going to the following IP addresses:
+- 103.45.67.89
+- 8.8.8.8 (Google DNS - likely checking internet connectivity)
+- 185.199.108.153
+
+The malware payload drops an executable file on the system. Security analysts should block the following file hashes immediately:
+MD5: 5d41402abc4b2a76b9719d911017c592
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

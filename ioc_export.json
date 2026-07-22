@@ -1,0 +1,42 @@
+{
+    "metadata": {
+        "description": "Automated Threat Intel Extraction",
+        "source_file": "threat_report.txt"
+    },
+    "indicators": {
+        "network": {
+            "enriched_ips": [
+                {
+                    "ip": "185.199.108.153",
+                    "country": "United States",
+                    "city": "San Francisco",
+                    "isp": "Fastly, Inc."
+                },
+                {
+                    "ip": "8.8.8.8",
+                    "country": "United States",
+                    "city": "Ashburn",
+                    "isp": "Google LLC"
+                },
+                {
+                    "ip": "103.45.67.89",
+                    "country": "Hong Kong",
+                    "city": "Kwai Chung",
+                    "isp": "CTG Server Limited"
+                }
+            ],
+            "malicious_emails": [
+                "admin@secure-update-portal.com",
+                "hr@fakedomain-verify.org"
+            ]
+        },
+        "host": {
+            "md5_hashes": [
+                "5d41402abc4b2a76b9719d911017c592"
+            ],
+            "sha256_hashes": [
+                "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            ]
+        }
+    }
+}
